@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>灵感收藏夹设置</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark">IV</div>
+        <div>
+          <h1>灵感收藏夹设置</h1>
+          <p>配置 Chrome 插件连接的本地服务。</p>
+        </div>
+      </header>
+
+      <form id="form">
+        <label>
+          本地服务地址
+          <input id="serverUrl" placeholder="http://localhost:3000" />
+        </label>
+        <div class="actions">
+          <button type="button" id="test">测试连接</button>
+          <button type="submit">保存设置</button>
+        </div>
+      </form>
+
+      <p id="status"></p>
+    </main>
+    <script src="./options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>保存灵感</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark">IV</div>
+        <div>
+          <h1>保存灵感</h1>
+          <p id="status">连接本地灵感库</p>
+        </div>
+      </header>
+
+      <section id="empty" class="empty" hidden>
+        请在网页图片上右键选择“保存到灵感库”，或打开收藏夹手动添加。
+      </section>
+
+      <form id="form" hidden>
+        <img id="preview" alt="图片预览" />
+        <label>
+          名称
+          <input id="name" placeholder="可留空，AI 自动命名" />
+        </label>
+        <label>
+          分类
+          <div class="category-line">
+            <select id="category"></select>
+            <button type="button" id="newCategory">新建</button>
+          </div>
+        </label>
+        <label>
+          备注
+          <textarea id="notes" rows="3" placeholder="可选"></textarea>
+        </label>
+        <div class="actions">
+          <button type="button" id="cancel">取消</button>
+          <button id="save" type="submit">保存</button>
+        </div>
+      </form>
+
+      <a id="openVault" href="http://localhost:3000" target="_blank">打开灵感库</a>
+      <a id="openOptions" href="../options/options.html" target="_blank">插件设置</a>
+    </main>
+    <script src="./popup.js"></script>
+  </body>
+</html>

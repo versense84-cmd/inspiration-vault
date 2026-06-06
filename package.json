@@ -1,0 +1,16 @@
+{
+  "name": "inspiration-vault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local inspiration vault with a Chrome extension, Node service, and React UI.",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace server",
+    "start": "npm run start --workspace server",
+    "build": "npm run build --workspace client",
+    "package:extension": "rm -f inspiration-vault-extension.zip && cd extension && zip -r ../inspiration-vault-extension.zip ."
+  }
+}
